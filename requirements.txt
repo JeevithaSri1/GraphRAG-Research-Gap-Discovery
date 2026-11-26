@@ -1,0 +1,27 @@
+# Core dependencies
+numpy
+pandas
+networkx
+pyspark
+
+# Web application
+streamlit
+
+# Generative AI
+google-generativeai
+
+# Graph database
+neo4j
+
+# Vector database
+chromadb
+
+# Environment configuration
+python-dotenv
+
+# Visualization
+matplotlib
+seaborn
+
+# Additional utilities
+typing-extensions
